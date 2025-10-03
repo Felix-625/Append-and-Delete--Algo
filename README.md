@@ -1,1 +1,3 @@
 # Append-and-Delete--Algo
+
+This problem where the goal is to determine if one string s can be converted into another string t in exactly k operations, using only appending or deleting characters. The main function reads the input strings s and t, and the integer k, processes the input using helper functions ltrim and rtrim to remove whitespace, and passes them to the appendAndDelete function (which is not yet implemented). The result, which should be either "Yes" or "No", is then written to an output file. The actual logic for checking whether the transformation is possible in exactly k operations is to be implemented in the appendAndDelete function.
